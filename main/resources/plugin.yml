@@ -1,0 +1,25 @@
+name: HunterNPCs
+version: '${project.version}'
+main: com.hunternpc.HunterNPC
+api-version: '1.21'
+description: Sistema de NPCs Souls-like com catalogo de skins configuravel.
+authors: [KatarsesTeam]
+website: www.katarses.com
+
+# Dependencia obrigatoria: O plugin nao liga sem o ProtocolLib
+depend:
+  - ProtocolLib
+
+# Comandos registrados
+commands:
+  hunternpc:
+    description: Comando principal para gerenciar os NPCs
+    usage: /hunternpc <spawn|reload|list> [id]
+    aliases: [hnpc, npc] # Voce pode usar /hnpc ou /npc tambem
+    permission: hunternpc.admin
+
+# Permissoes
+permissions:
+  hunternpc.admin:
+    description: Permissao total para criar e editar NPCs
+    default: op

@@ -1,0 +1,22 @@
+# Translation File - English (US)
+# Use '&' for colors. Ex: &c (Red), &a (Green), &f (White), &l (Bold).
+
+prefix: "&8[&4HunterNPC&8] &f"
+
+general:
+  no-permission: "&cYou do not have permission to use this command."
+  config-reloaded: "&aConfiguration and NPC catalog reloaded successfully!"
+  only-players: "&cOnly players can execute this command."
+
+command:
+  usage: "&cCorrect usage: /hnpc <spawn|reload|list> [id]"
+  npc-not-found: "&cNo NPC found in the catalog with ID: &7%id%"
+  spawn-success: "&aThe NPC &e%id% &ahas been summoned at your location!"
+  location-updated: "&eThe NPC &7%id% &ealready existed, but was moved here."
+  list-header: "&8&m--------&r &6NPC Catalog &8&m--------"
+  list-format: "&7- &f%id% &7(&e%name%&7) [%status%&7]"
+  status-spawned: "&aSUMMONED"
+  status-catalog: "&7CATALOG"
+
+interact:
+  cooldown: "&cYou must wait before interacting again."

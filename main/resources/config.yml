@@ -1,0 +1,34 @@
+#  _   _             _             _   _ ____   ____
+# | | | |_   _ _ __ | |_ ___ _ __ | \ | |  _ \ / ___|
+# | |_| | | | | '_ \| __/ _ \ '__||  \| | |_) | |
+# |  _  | |_| | | | | ||  __/ |   | |\  |  __/| |___
+# |_| |_|\__,_|_| |_|\__\___|_|   |_| \_|_|    \____|
+#
+# Configuração Principal - HunterNPCs Awaken
+# Desenvolvido por: Katarses Team
+
+# Define a linguagem das mensagens do plugin.
+# O plugin buscará o arquivo correspondente na pasta /lang.
+# Opções atuais: 'pt-br', 'en-us'
+language: 'pt-br'
+
+# Configurações de Otimização e Visualização
+settings:
+  # Distância máxima (em blocos) para o NPC aparecer para o jogador.
+  # 48 a 64 blocos é o ideal para não pesar o cliente Bedrock.
+  view-distance: 48
+
+  # Tempo de espera (em segundos) entre cliques no NPC.
+  # Impede que o jogador 'floode' o chat clicando rápido demais.
+  interact-cooldown: 2
+
+  # Ative para ver logs técnicos no console (útil para desenvolvimento).
+  debug-mode: false
+
+# Configurações de Comportamento Padrão dos NPCs
+defaults:
+  # Se true, os NPCs recém-criados olharão para o jogador por padrão.
+  look-at-player: true
+  
+  # Nome padrão se nenhum for definido
+  display-name: "&7Viajante Desconhecido"

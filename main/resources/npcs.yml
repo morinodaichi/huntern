@@ -1,0 +1,46 @@
+#  _   _ ____   ____
+# | \ | |  _ \ / ___|   Catálogo de NPCs - HunterNPCs
+# |  \| | |_) | |       Adicione novos NPCs aqui e use /hnpc spawn <id>
+# | |\  |  __/| |___
+# |_| \_|_|    \____|
+#
+# DICA: Para pegar Value/Signature da skin, use sites como mineskin.org
+
+npcs:
+  # --- Exemplo 1: NPC já posicionado no mundo ---
+  guardiao_ponte:
+    display_name: "&cGuardião da Ponte"
+    # Se 'location' estiver preenchido, o NPC nasce aqui ao ligar o server
+    location:
+      world: "world"
+      x: 100.5
+      y: 71.0
+      z: -250.5
+      yaw: 180.0
+      pitch: 0.0
+    skin:
+      # Exemplo de skin (Steve) - Substitua pelos valores reais do Mineskin
+      value: "ewogICJ0aW1lc3RhbXAiIDogMTYy..." 
+      signature: "vL3m..."
+    settings:
+      look_at_player: true
+      interact_cooldown: 3
+    actions:
+      - "[MESSAGE] &cGuardião: &fNinguém passa por aqui sem o emblema."
+      - "[SOUND] ENTITY_IRON_GOLEM_STEP 1.0 0.5"
+
+  # --- Exemplo 2: NPC de Catálogo (Sem local definido) ---
+  mercador_almas:
+    display_name: "&5Mercador de Almas"
+    # Location null significa que ele existe no config, mas não tá no mapa ainda.
+    # Use: /hnpc spawn mercador_almas
+    location: null
+    skin:
+      value: "COLOQUE_O_VALUE_AQUI"
+      signature: "COLOQUE_A_SIGNATURE_AQUI"
+    settings:
+      look_at_player: true
+    actions:
+      - "[MESSAGE] &5Mercador: &dAh... você cheira a medo."
+      - "[MESSAGE] &5Mercador: &dQuer trocar suas memórias por poder?"
+      - "[SOUND] ENTITY_VILLAGER_AMBIENT 1.0 0.1"
